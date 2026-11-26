@@ -1,6 +1,6 @@
 from math import pi, sqrt
 
-def shapes_calculator(dimensions):
+def shapes_calculator(shapes, parameter, dimensions):
 
 	result = 0
 
@@ -144,5 +144,5 @@ def shapes_calculator(dimensions):
 shape = "cylinder"
 parameter = "volume"
 dimensions = { "radius": 3, "height": 2 }
-calculate_shape = shapes_calculator(dimensions)
+calculate_shape = shapes_calculator(shape, parameter, dimensions)
 print(f"{parameter} = {calculate_shape}")
